@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5C0000&height=200&section=header&text=Aurangzeb%20Sunny&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20SaaS%20Architect%20%7C%20Founder%2C%20RizQara%20Tech&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=5C0000&height=200&section=header&text=Md%20Mizanur%20Rahman&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20SaaS%20Architect%20%7C%20Founder%2C%20RizQara%20Tech&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://komarev.com/ghpvc/?username=royestheking-a11y&label=PROFILE%20VIEWS&color=5C0000&style=for-the-badge&labelColor=FFFFFF" />
 &nbsp;
@@ -34,7 +34,7 @@
 I design, build, and ship complete digital products — from pixel-perfect UI to production-grade backend architecture. As **Founder of RizQara Tech**, I lead a 10-person team delivering SaaS platforms, automation systems, and web infrastructure for clients across Bangladesh, the UAE, and beyond.
 
 - 🏛️ &nbsp;Computer Science & Engineering student, Southeast University, Dhaka
-- 🚀 &nbsp;Founder & Lead Architect, **RizQara Tech** (est. Jan 2025)
+- 🚀 &nbsp;Founder & Lead Architect, **RizQara Tech** (est. September 2024)
 - 🥇 &nbsp;**Gold Medalist**, 47th National Science & Technology Fair — *Admission Bondhu*
 - 🔭 &nbsp;Building **Pengu** (AI Assistant) and **Admission Bondhu** (EdTech) as flagship platforms
 - 🛰️ &nbsp;Competitor, International Astronomy & Astrophysics Competition (IAAC) 2026
@@ -156,7 +156,7 @@ Online pharmacy management system · `TypeScript`
 ## &nbsp;&nbsp;✦ RizQara Tech — Digital Solutions, End to End
 
 <div align="center">
-<img src="https://img.shields.io/badge/FOUNDED-JANUARY%202025-5C0000?style=for-the-badge&labelColor=C9A84C&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOUNDED-SEPTEMBER%202024-5C0000?style=for-the-badge&labelColor=C9A84C&logoColor=white"/>
 <img src="https://img.shields.io/badge/TEAM-10%2B%20SPECIALISTS-5C0000?style=for-the-badge&labelColor=C9A84C&logoColor=white"/>
 <img src="https://img.shields.io/badge/MARKETS-BANGLADESH%20%C2%B7%20UAE-5C0000?style=for-the-badge&labelColor=C9A84C&logoColor=white"/>
 </div>
