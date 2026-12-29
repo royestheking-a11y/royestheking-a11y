@@ -14,7 +14,7 @@
 <a href="https://www.linkedin.com/in/mizanurrahmansunny/">
 <img src="https://img.shields.io/badge/LINKEDIN-5C0000?style=for-the-badge&logo=linkedin&logoColor=C9A84C&labelColor=5C0000" />
 </a>
-<a href="mailto:aurangzebsunnyy@gmail.com">
+<a href="mailto:mizan.rizqaratech@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-5C0000?style=for-the-badge&logo=gmail&logoColor=C9A84C&labelColor=5C0000" />
 </a>
 <a href="https://www.rizqara.tech">
@@ -298,7 +298,7 @@ jobs:
 
 I'm currently available for **remote full-time roles**, **freelance projects**, **SaaS partnerships**, and **startup collaborations**.
 
-<a href="mailto:aurangzebsunnyy@gmail.com">
+<a href="mailto:mizan.rizqaratech@gmail.com">
 <img src="https://img.shields.io/badge/LET'S%20TALK-5C0000?style=for-the-badge&logo=gmail&logoColor=C9A84C&labelColor=5C0000"/>
 </a>
 
